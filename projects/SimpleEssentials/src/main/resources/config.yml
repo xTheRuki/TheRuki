@@ -1,0 +1,25 @@
+settings:
+  join-message-enabled: true
+  quit-message-enabled: true
+
+messages:
+  first-join: "&aWelcome to the server, &e%player%&a! This is your first time here."
+  join: "&7[&a+&7] &e%player%"
+  quit: "&7[&c-&7] &e%player%"
+  afk-on: "&7%player% &eis now AFK."
+  afk-off: "&7%player% &eis no longer AFK."
+  ping: "&aYour ping is &e%ping%ms&a."
+  ping-other: "&e%player%&a's ping is &e%ping%ms&a."
+  ping-console-usage: "&cUsage: /ping <player>"
+  player-not-found: "&cPlayer &e%player% &cnot found."
+  only-players: "&cOnly players can use this command."
+  no-permission: "&cYou don't have permission to use this command."
+  home-set: "&aHome &e%home% &aset."
+  home-teleported: "&aTeleported to home &e%home%&a."
+  home-deleted: "&aHome &e%home% &adeleted."
+  home-not-found: "&cHome &e%home% &cnot found."
+  homes-empty: "&cYou don't have any homes yet. Use /sethome to create one."
+  homes-header: "&aYour homes:"
+  homes-entry: "&7- &e%home%"
+  reload-success: "&aSimpleEssentials configuration reloaded."
+  admin-usage: "&cUsage: /theruki reload"
