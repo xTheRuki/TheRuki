@@ -1,0 +1,20 @@
+name: DeadLoot
+version: 1.0.0
+main: io.github.xtheruki.deadloot.DeadLoot
+api-version: '1.20'
+description: Death chest plugin - your loot is stored in a chest when you die, and other players can open it and take your items.
+author: TheRuki
+website: https://github.com/xTheRuki/DeadLoot
+
+commands:
+  deadloot:
+    description: DeadLoot admin command
+    usage: /deadloot <reload|list>
+
+permissions:
+  deadloot.use:
+    description: Your death creates a death chest and you can loot death chests
+    default: true
+  deadloot.admin:
+    description: Use /deadloot reload and /deadloot list
+    default: op
