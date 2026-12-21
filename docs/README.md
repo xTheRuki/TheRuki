@@ -4,7 +4,7 @@
 
 ## اجرا محلی
 
-از ریشه‌ی این پوشه (`site/`):
+از ریشه‌ی این پوشه (`docs/`):
 
 ```bash
 python3 -m http.server 8080
@@ -20,6 +20,11 @@ python3 -m http.server 8080
 - شبکه‌ی ابزارها (Java، HTML/CSS/JS، Python، Node.js، Linux، Nginx، Apache، Docker، MySQL، Git، VS Code، IntelliJ) + نشان‌های ابزارهای AI
 - بخش ارتباط: Discord و GitHub
 
-## نکاتی دربارهٔ کداسپیس
+## استقرار (GitHub Pages)
 
-این سایت روی شاخه‌ی `arena/f29a7818-xtheruki` ساخته شده است تا اگر در زمان آزادسازی سقف سهمیه (allowance) گیت‌هاب، ساخت کداسپیس از طریق UI یا `gh` راهی شد، همین فایل‌ها را داخل کداسپیس سرو کنید. اکنون ساخت کداسپیس در حساب شما غیرفعال است.
+این سایت روی همان ریپازیتوری و از شاخه‌ی `arena/f29a7818-xtheruki` به‌طور مستقیم روی **GitHub Pages** سرو می‌شود:
+
+- ادرس: `https://xtheRuki.github.io/` (از پوشه‌ی `docs/`)
+- منبع: پوشه‌ی `docs/` روی شاخه‌ی `arena/f29a7818-xtheruki`
+- اگر کداسپیس فعال شد، همان فایل‌ها (`docs/`) در آن نیز قابل اجرا و مشاهده است.
+
