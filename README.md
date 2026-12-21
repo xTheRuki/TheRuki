@@ -11,7 +11,7 @@
 <h1 align="center">Hi, I'm TheRuki <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="32" alt="Waving hand" /></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Currently+working+on+Minecraft+projects;Web+Developer+%26+Hosting+Enthusiast;Learning+Networking+basics;Always+learning+something+new" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Currently+working+on+Minecraft+projects;Web+Developer+%26+Hosting+Enthusiast;Learning+Networking+basics;Using+AI+tools+every+day;Always+learning+something+new" alt="Typing animation" />
 </p>
 
 <p align="center">
