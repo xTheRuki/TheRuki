@@ -1,8 +1,7 @@
 <!--
   👋 Welcome to xTheRuki's profile repo!
-  ✏️ TO CUSTOMIZE: replace YOUR_DISCORD_ID in the "Connect with me" section
-     with your real Discord user ID (Discord > Settings > Advanced > Developer Mode,
-     then right-click your name > Copy User ID). Everything else updates automatically.
+  ✏️ TO CUSTOMIZE: edit the typing lines, badges and icon rows below.
+     Stats, views, followers and stars update automatically.
 -->
 
 <p align="center">
@@ -40,9 +39,8 @@
 ### 🌐 Connect with me
 
 <p align="center">
-  <!-- TODO: replace YOUR_DISCORD_ID with your Discord user ID -->
-  <a href="https://discord.com/users/YOUR_DISCORD_ID">
-    <img src="https://img.shields.io/badge/Discord-%235865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://discord.com/users/under0construction">
+    <img src="https://img.shields.io/badge/Discord-%40under0construction-%235865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @under0construction" />
   </a>
   <a href="https://github.com/xTheRuki">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
