@@ -3,230 +3,235 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="وب‌سایت شخصی TheRuki — توسعه‌دهنده وب، عاشقش میزکرفت، میزبانی و شبکه" />
-  <meta name="theme-color" content="#0a0614" />
+  <meta name="description" content="TheRuki — وب‌سایت شخصی: توسعه‌دهنده وب، میزبانی و شبکه؛ میزکرفت هم بخش جدانشدنی." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="color-scheme" content="dark" />
   <title>TheRuki — وب‌سایت شخصی</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23ffffff'/%3E%3Cpath d='M14 20h36M14 32h36M14 44h22' stroke='%23000000' stroke-width='7' stroke-linecap='square'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- ===== BACKGROUND ===== -->
-  <div class="bg-orbs" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-    <div class="grid-lines"></div>
-  </div>
 
-  <!-- ===== NAV ===== -->
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#home" class="logo" aria-label="TheRuki — صفحه اصلی">
-        <span class="logo-box" aria-hidden="true">▦</span>
-        <span class="logo-text">The<em>Ruki</em></span>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="topnav" id="topnav">
+    <div class="container">
+      <a href="#home" class="brand" aria-label="TheRuki — صفحه اصلی">
+        <span class="brand-mark" aria-hidden="true">TR</span>
+        <span class="brand-name">TheRuki</span>
       </a>
       <nav class="nav-links" aria-label="منوی اصلی">
-        <a href="#home" class="nav-link" data-nav="home">خانه</a>
-        <a href="#about" class="nav-link" data-nav="about">درباره من</a>
-        <a href="#projects" class="nav-link" data-nav="projects">پروژه‌ها</a>
-        <a href="#tools" class="nav-link" data-nav="tools">ابزارها</a>
-        <a href="#contact" class="nav-link" data-nav="contact">تماس</a>
+        <a href="#about" data-nav="about">درباره من</a>
+        <a href="#projects" data-nav="projects">پروژه‌ها</a>
+        <a href="#tools" data-nav="tools">ابزارها</a>
+        <a href="#contact" data-nav="contact">تماس</a>
       </nav>
       <a class="nav-cta" href="https://github.com/xTheRuki" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.72 1.26 3.38.97.1-.76.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.38-5.27 5.66.42.36.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-        GitHub
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.72 1.26 3.38.97.1-.76.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.38-5.27 5.66.42.36.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        <span>GitHub</span>
       </a>
     </div>
   </header>
 
-  <main id="home">
+  <main>
+
     <!-- ===== HERO ===== -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> سلام، من <strong>TheRuki</strong>&nbsp;هستم</p>
-        <h1 class="hero-title" id="hero-title">
-          توسعه‌دهنده وب<br />
-          <span class="gradient-text">عاشقش میزکرفت</span>
-        </h1>
-        <p class="hero-typing" aria-live="polite">
-          <span id="typing-text"></span><span class="cursor" aria-hidden="true"></span>
-        </p>
-        <div class="hero-badges" aria-label="زمینه‌های کاری">
-          <span class="badge badge-minecraft">⛏ میزکرفت</span>
-          <span class="badge badge-web">🕸 توسعه وب</span>
-          <span class="badge badge-host">☁ میزبانی و شبکه</span>
-          <span class="badge badge-ai">✦ هوش مصنوعی</span>
-        </div>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary"><span>دیدن پروژه‌ها</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16"/><path d="m6 14 6 6 6-6"/></svg></a>
-          <a href="#contact" class="btn btn-ghost">ارتباط با من</a>
-        </div>
-        <dl class="hero-stats">
-          <div class="stat"><dt>ریپازیتوری</dt><dd>۲</dd></div>
-          <div class="stat"><dt>پلاگین میزکرفت</dt><dd>۱+</dd></div>
-          <div class="stat"><dt>زبان برنامه‌نویسی</dt><dd>۴+</dd></div>
-        </dl>
-      </div>
-      <div class="hero-visual reveal">
-        <div class="hero-frame">
-          <img src="assets/hero.jpg" alt="تصویری هنری از صندوقچه‌ای میزکرفت با هولوگرام و بلوک‌های شناور در شب میدان بنفش" width="1200" height="675" fetchpriority="high" />
-          <div class="hero-frame-glow" aria-hidden="true"></div>
-          <div class="hero-frame-badge" aria-hidden="true">
-            <span class="hero-frame-badge-title">TheRuki</span>
-            <span class="hero-frame-badge-sub">Web Developer &amp; Hosting Fan</span>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-meta reveal"><span class="dot" aria-hidden="true"></span><span dir="ltr">@xtheRuki&nbsp;/&nbsp;web · hosting · minecraft</span></p>
+          <h1 class="hero-title reveal" id="hero-title">سازنده‌ی<br /><em>چیزهای تمیز</em></h1>
+          <p class="hero-sub reveal">TheRuki است — توسعه‌دهنده وب، میزبان‌باز و عاشقی میزکرفت و همیشه در حال یادگیری یک چیزِ تازه. پروژه‌های زنده می‌سازم، وب‌سایت‌ها را سریع می‌برم بالا و هیچ‌وقت از دقیق‌بودن دست نمی‌کشم.</p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">مشاهده‌ی پروژه‌ها</a>
+            <a href="#contact" class="btn btn-ghost">ارتباط با من</a>
           </div>
+          <dl class="hero-stats reveal">
+            <div class="stat"><dt><span class="dir-ltr mono">repos</span></dt><dd class="mono">۲</dd></div>
+            <div class="stat"><dt><span class="dir-ltr mono">plugins</span></dt><dd class="mono">۱+</dd></div>
+            <div class="stat"><dt><span class="dir-ltr mono">stacks</span></dt><dd class="mono">۴+</dd></div>
+            <div class="stat"><dt><span class="dir-ltr mono">languages</span></dt><dd class="mono">۴+</dd></div>
+          </dl>
         </div>
-        <div class="hero-orbit" aria-hidden="true"></div>
+        <figure class="hero-visual reveal">
+          <div class="hero-frame">
+            <img src="assets/hero.jpg" alt="صندوقچه‌ای voxel در یک فضای تاریک، با هولوگرام و بلوک‌های شناور کم‌رنگ" width="1200" height="675" fetchpriority="high" />
+          </div>
+          <figcaption class="mono" dir="ltr">/assets/hero.jpg — 1200×675</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- ===== MARQUEE ===== -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>میزکرفت</span><i>✦</i><span>توسعه‌ی وب</span><i>✦</i><span>میزبانی سرور</span><i>✦</i><span>شبکه</span><i>✦</i><span>ابزارهای هوش مصنوعی</span><i>✦</i><span>جاوا</span><i>✦</i><span>HTML · CSS · JS</span><i>✦</i><span>Docker</span><i>✦</i>
-        <span>میزکرفت</span><i>✦</i><span>توسعه‌ی وب</span><i>✦</i><span>میزبانی سرور</span><i>✦</i><span>شبکه</span><i>✦</i><span>ابزارهای هوش مصنوعی</span><i>✦</i><span>جاوا</span><i>✦</i><span>HTML · CSS · JS</span><i>✦</i><span>Docker</span><i>✦</i>
-      </div>
-    </div>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="section-head reveal">
-        <span class="section-kicker">درباره من</span>
-        <h2 class="section-title" id="about-title">یک گردشگر همیشه در حال کشف</h2>
-        <p class="section-sub">من TheRuki هستم — ترکیبی از دنیای voxel و دنیای کد. پروژه‌های میزکرفت می‌سازم، وب‌سایت‌ها را بالا می‌آورم و هیچ‌وقت از پرسیدن سوال جدید دست نمی‌کشم.</p>
-      </div>
-      <div class="about-grid">
-        <article class="card about-card reveal">
-          <div class="card-icon" aria-hidden="true">⛏</div>
-          <h3>میزکرفت و پلاگین‌نویسی</h3>
-          <p>نوشتن پلاگین‌های مدرن برای سرورهای Paper/Purpur. DeadLoot — یک سیستم خزانه‌ی مرگ — نتیجه‌ی همان علاقه‌ی قدیمی است.</p>
-        </article>
-        <article class="card about-card reveal">
-          <div class="card-icon" aria-hidden="true">🕸</div>
-          <h3>توسعه‌ی وب</h3>
-          <p>ساخت وب‌سایت‌های تمیز و سریع با HTML، CSS و جاوا اسکریپت؛ بدون وابستگی سنگین و با طراحی واکنش‌گرا.</p>
-        </article>
-        <article class="card about-card reveal">
-          <div class="card-icon" aria-hidden="true">☁</div>
-          <h3>میزبانی و شبکه</h3>
-          <p>علاقه به میزبانی وب، لینوکس و درک پایه‌های شبکه — از زیرساخت تا سرویس‌دهی امن.</p>
-        </article>
-        <article class="card about-card reveal">
-          <div class="card-icon" aria-hidden="true">✦</div>
-          <h3>هوش مصنوعی در روزمره</h3>
-          <p>استفاده از ابزارهای AI برای کدنویسی، یادگیری و سریع‌تر پیش‌رفتن. همیشه در حال یادگیری چیزی تازه.</p>
-        </article>
+    <!-- ===== PROFILE ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono label" dir="ltr">01 — profile</span>
+          <h2 class="section-title" id="about-title">یک پژوهشگرِ کد و جهان</h2>
+          <p class="section-sub">ترکیبی از دنیای voxel و دنیای کد؛ می‌مانم از جهات کوچک، با هدفی بزرگ.</p>
+        </div>
+        <div class="profile-grid">
+          <div class="profile-lede reveal">
+            <p>من TheRuki هستم — از روزهای اول در دنیای میزکرفت، عاشقِ ساخته‌شدن چیزها بودم. امروز همان علاقه را روی کد می‌آورم: از پلاگین‌های Paper گرفته تا وب‌سایت‌هایی که سریع و تمیز بارگذاری می‌شوند.</p>
+            <p>این صفحه را خودم ساخته‌ام — بدون فریم‌ورک، بدون وابستگی سنگین، تنها با HTML، CSS و JS خالص. هر خطش به دقت فکر شده است.</p>
+          </div>
+          <ol class="profile-list">
+            <li class="profile-row reveal">
+              <span class="mono mono-dim" dir="ltr">01</span>
+              <h3>میزکرفت و پلاگین‌نویسی</h3>
+              <p>پلاگین‌های مدرن و خودکفا برای سرورهای Paper/Purpur — DeadLoot نمونه‌ای از همان علاقه‌ی قدیم است.</p>
+            </li>
+            <li class="profile-row reveal">
+              <span class="mono mono-dim" dir="ltr">02</span>
+              <h3>توسعه‌ی وب</h3>
+              <p>وب‌سایت‌های تمیز و سریع با HTML، CSS و JavaScript؛ طراحی واکنش‌گرا، بدون وابستگی اضافه.</p>
+            </li>
+            <li class="profile-row reveal">
+              <span class="mono mono-dim" dir="ltr">03</span>
+              <h3>میزبانی و شبکه</h3>
+              <p>علاقه‌مند به میزبانی وب، لینوکس و درک پایه‌های شبکه — از زیرساخت تا سرویس‌دهی مطمئن.</p>
+            </li>
+            <li class="profile-row reveal">
+              <span class="mono mono-dim" dir="ltr">04</span>
+              <h3>هوش مصنوعی در روزمره</h3>
+              <p>استفاده از ابزارهای AI برای ساخت بهتر، یادگیری سریع‌تر و بیشتر ساختن. همیشه در حال یادگیریِ چیزی تازه.</p>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <!-- ===== PROJECTS ===== -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-head reveal">
-        <span class="section-kicker">پروژه‌ها</span>
-        <h2 class="section-title" id="projects-title">چیزهایی که ساخته‌ام</h2>
-        <p class="section-sub">دو پروژه‌ی فعلی — یکی زنده در دنیای میزکرفت و دیگری همین وب‌سایت شخصی.</p>
-      </div>
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-media">
-            <img src="assets/deadloot.jpg" alt="صندوقچه‌ی میزکرفت با هولوگرام اطلاعات و ذره‌های بنفش" width="900" height="900" loading="lazy" />
-            <span class="project-tag">Featured</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span class="project-dot" aria-hidden="true"></span> پلاگین میزکرفت · Paper 1.21+</div>
-            <h3>DeadLoot</h3>
-            <p>وقتی بازیکن بمیرد، اشیایش در یک صندوقچه‌ی مرگ ذخیره می‌شوند و دیگران می‌توانند آن را باز کنند. هولوگرام زنده، حفاظت صاحب‌خانه، ذرات محیطی و پاک‌سازی خودکار — بدون هیچ وابستگی خارجی.</p>
-            <ul class="tag-row" aria-label="تکنولوژی‌ها">
-              <li>Java 21</li><li>Paper 1.21+</li><li>Maven/Gradle</li><li>MiniMessage</li><li>MIT</li>
-            </ul>
-            <a class="btn btn-primary btn-small" href="https://github.com/xTheRuki/DeadLoot" target="_blank" rel="noopener">دیدن کد در GitHub
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-            </a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-media project-media-placeholder">
-            <svg viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="این وب‌سایت">
-              <defs>
-                <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#a855f7" /><stop offset="100%" stop-color="#4c1d95" />
-                </linearGradient>
-              </defs>
-              <rect width="1200" height="1200" rx="60" fill="#150b26" />
-              <circle cx="600" cy="600" r="380" fill="url(#pg)" opacity="0.25" />
-              <path d="M240 780 L480 780 L600 340 L720 780 L960 780" fill="none" stroke="#e9d5ff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" />
-              <rect x="460" y="230" width="280" height="150" rx="24" fill="none" stroke="#c084fc" stroke-width="20" />
-              <circle cx="600" cy="305" r="70" fill="url(#pg)" />
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span class="project-dot" aria-hidden="true"></span> توسعه وب · همین لحظه</div>
-            <h3>وب‌سایت شخصی TheRuki</h3>
-            <p>یک صفحه‌ی شخصی سبک، سریع و واکنش‌گرا با ظاهر بنفش — همین صفحۀ کنونی. HTML، CSS و جاوا اسکریپت خالص، بدون فریم‌ورک و بدون وابستگی سنگین.</p>
-            <ul class="tag-row" aria-label="تکنولوژی‌ها">
-              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>بدون وابستگی</li>
-            </ul>
-            <a class="btn btn-ghost btn-small" href="#contact">ارتباط با من</a>
-          </div>
-        </article>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono label" dir="ltr">02 — featured</span>
+          <h2 class="section-title" id="projects-title">پروژه‌های زنده</h2>
+          <p class="section-sub">دو کارِ فعلی — یکی در دنیای سرورهای میزکرفت و دیگری همین صفحه‌ی کنونی.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/deadloot.jpg" alt="صندوقچه‌ی voxel با هولوگرام و ذرات سبک در پس‌زمینه‌ای تاریک" width="900" height="900" loading="lazy" />
+              <span class="mono mono-tag" dir="ltr">featured</span>
+            </div>
+            <div class="project-body">
+              <p class="project-meta mono mono-dim" dir="ltr">paper 1.21+ &nbsp;·&nbsp; java 21 &nbsp;·&nbsp; MIT</p>
+              <h3 class="project-title">DeadLoot</h3>
+              <p class="project-desc">وقتی بازیکن بمیرد، اشیایش در یک صندوقچه‌ی مرگِ زنده ذخیره می‌شود: هولوگرام زنده، حفاظت صاحب‌خانه، ذرات محیطی و پاک‌سازی خودکار — بدون هیچ وابستگی خارجی.</p>
+              <ul class="chip-row" aria-label="تکنولوژی‌ها">
+                <li class="chip" dir="ltr">Java 21</li>
+                <li class="chip" dir="ltr">Paper 1.21+</li>
+                <li class="chip" dir="ltr">MiniMessage</li>
+                <li class="chip" dir="ltr">Gradle</li>
+                <li class="chip" dir="ltr">Armor Stand &amp; Hologram</li>
+              </ul>
+              <a class="btn btn-primary btn-small" href="https://github.com/xTheRuki/DeadLoot" target="_blank" rel="noopener">
+                دیدن کد در GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="project-card project-card-secondary reveal">
+            <div class="project-media media-code" aria-hidden="true">
+              <svg viewBox="0 0 600 440" width="100%" height="100%">
+                <rect x="30" y="40" width="540" height="360" rx="18" fill="none" stroke="#2c2c2c" stroke-width="2"/>
+                <path d="M30 96h540" stroke="#2c2c2c" stroke-width="2"/>
+                <circle cx="60" cy="68" r="7" fill="#2c2c2c"/>
+                <circle cx="88" cy="68" r="7" fill="#2c2c2c"/>
+                <circle cx="116" cy="68" r="7" fill="#2c2c2c"/>
+                <text x="70" y="170" fill="#8a8a8a" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">&lt;</text>
+                <text x="85" y="170" fill="#ffffff" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">/</text>
+                <text x="105" y="170" fill="#8a8a8a" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">&gt;</text>
+                <text x="112" y="240" fill="#5c5c5c" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">&lt;site&gt;</text>
+                <text x="112" y="292" fill="#5c5c5c" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">  &lt;title&gt;TheRuki&lt;/title&gt;</text>
+                <text x="112" y="330" fill="#5c5c5c" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">  &lt;body&gt;clean&lt;/body&gt;</text>
+                <text x="112" y="362" fill="#5c5c5c" font-family="ui-monospace, 'Cascadia Mono', Menlo, monospace" font-size="22">&lt;/site&gt;</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-meta mono mono-dim" dir="ltr">static · vanilla html/css/js</p>
+              <h3 class="project-title">وب‌سایت شخصی TheRuki</h3>
+              <p class="project-desc">یک صفحه‌ی ساده، سریع و ریسپانسیو — بدون فریم‌ورک و بدون وابستگی. همين صفحۀ کنونی.</p>
+              <ul class="chip-row" aria-label="تکنولوژی‌ها">
+                <li class="chip" dir="ltr">HTML5</li>
+                <li class="chip" dir="ltr">CSS3</li>
+                <li class="chip" dir="ltr">JavaScript</li>
+              </ul>
+              <a class="btn btn-ghost btn-small" href="#contact">ارتباط با من</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ===== TOOLS ===== -->
-    <section class="section tools" id="tools" aria-labelledby="tools-title">
-      <div class="section-head reveal">
-        <span class="section-kicker">ابزارها</span>
-        <h2 class="section-title" id="tools-title">زبان‌ها و ابزارها</h2>
-        <p class="section-sub">مجموعۀ ابزارهایی که روزانه با آن‌ها کار می‌کنم — از برنامه‌نویسی تا زیرساخت.</p>
-      </div>
-      <ul class="tool-grid">
-        <li class="tool reveal"><span class="tool-mark" style="--c:#f97316">J</span><span class="tool-name">Java</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#e34f26">H5</span><span class="tool-name">HTML5</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#38bdf8">C3</span><span class="tool-name">CSS3</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#facc15">JS</span><span class="tool-name">JavaScript</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#4ade80">Py</span><span class="tool-name">Python</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#2dd4a8">Node</span><span class="tool-name">Node.js</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#e2e8f0">Ln</span><span class="tool-name">Linux</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#f44336">Nx</span><span class="tool-name">Nginx</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#60a5fa">Ap</span><span class="tool-name">Apache</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#38bdf8">Dk</span><span class="tool-name">Docker</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#a78bfa">My</span><span class="tool-name">MySQL</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#fb7185">Git</span><span class="tool-name">Git</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#22d3ee">VS</span><span class="tool-name">VS Code</span></li>
-        <li class="tool reveal"><span class="tool-mark" style="--c:#c084fc">IJ</span><span class="tool-name">IntelliJ IDEA</span></li>
-      </ul>
-      <div class="ai-row reveal" aria-label="ابزارهای هوش مصنوعی">
-        <span class="ai-label">✦ ابزارهای هوش مصنوعی:</span>
-        <span class="ai-pill">Claude</span><span class="ai-pill">ChatGPT</span><span class="ai-pill">GitHub Copilot</span><span class="ai-pill">Gemini</span><span class="ai-pill">DeepSeek</span><span class="ai-pill">Perplexity</span>
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono label" dir="ltr">03 — toolbox</span>
+          <h2 class="section-title" id="tools-title">زبان‌ها و ابزارها</h2>
+          <p class="section-sub">هر چیزی که در روزمره با آن کار می‌کنم — از برنامه‌نویسی تا زیرساخت.</p>
+        </div>
+        <ul class="tool-grid">
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">J</span><span class="tool-name">Java</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">H5</span><span class="tool-name">HTML5</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">C3</span><span class="tool-name">CSS3</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">JS</span><span class="tool-name">JavaScript</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Py</span><span class="tool-name">Python</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Nd</span><span class="tool-name">Node.js</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Ln</span><span class="tool-name">Linux</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Nx</span><span class="tool-name">Nginx</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Ap</span><span class="tool-name">Apache</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Dk</span><span class="tool-name">Docker</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">My</span><span class="tool-name">MySQL</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">Git</span><span class="tool-name">Git</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">VS</span><span class="tool-name">VS Code</span></li>
+          <li class="tool reveal"><span class="tool-abbr mono" dir="ltr">IJ</span><span class="tool-name">IntelliJ IDEA</span></li>
+        </ul>
+        <div class="ai-row reveal">
+          <span class="ai-label">✦ ابزارهای AI</span>
+          <span class="chip" dir="ltr">Claude</span>
+          <span class="chip" dir="ltr">ChatGPT</span>
+          <span class="chip" dir="ltr">GitHub Copilot</span>
+          <span class="chip" dir="ltr">Gemini</span>
+          <span class="chip" dir="ltr">DeepSeek</span>
+          <span class="chip" dir="ltr">Perplexity</span>
+        </div>
       </div>
     </section>
 
     <!-- ===== CONTACT ===== -->
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card reveal">
-        <span class="section-kicker">ارتباط</span>
-        <h2 class="contact-title" id="contact-title">می‌خواهی با من صحبت کنی؟</h2>
-        <p class="contact-sub">عضو Discord هم بد نیست — @under0construction، یا مستقیم از GitHub.</p>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="https://discord.com/users/under0construction" target="_blank" rel="noopener">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.83 19.83 0 0 0 15.77 3a.74.74 0 0 0-.8.39 13.48 13.48 0 0 0-4.94 0 0.74.74 0 0 0-.8-.39c-2.5.48-4.9 1.3-7.12 2.38A.78.78 0 0 0 1.8 9.26a20.1 20.1 0 0 0 5.99 5.89.87.87 0 0 0 .43-.58 7.73 7.73 0 0 1-2.1-1.02.69.69 0 0 1-.07-.72c.14-.1.28-.2.41-.31a.74.74 0 0 1 .8.02l.07.03c1.68 1.24 3.5 2.02 5.74 2.28a.72.72 0 0 0 .76 0c2.24-.26 4.06-1.04 5.74-2.28l.07-.03a.74.74 0 0 1 .8-.02c.13.11.27.21.41.31a.69.69 0 0 1-.07.72c-.64.35-1.33.66-2.1 1.02a.87.87 0 0 0 .43.58 20.17 20.17 0 0 0 6-5.88.78.78 0 0 0-.11-.89Z"/></svg>
-            Discord — @under0construction
-          </a>
-          <a class="btn btn-ghost" href="https://github.com/xTheRuki" target="_blank" rel="noopener">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.72 1.26 3.38.97.1-.76.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.38-5.27 5.66.42.36.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-            GitHub
-          </a>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="mono label" dir="ltr">04 — contact</p>
+          <h2 id="contact-title" class="contact-title">می‌خواهی با من صحبت کنی؟</h2>
+          <p class="contact-sub">وارد Discord را می‌شود — <strong dir="ltr">@under0construction</strong> — یا مستقیم به GitHub.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://discord.com/users/under0construction" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.83 19.83 0 0 0 15.77 3a.74.74 0 0 0-.8.39 13.48 13.48 0 0 0-4.94 0 0.74.74 0 0 0-.8-.39c-2.5.48-4.9 1.3-7.12 2.38A.78.78 0 0 0 1.8 9.26a20.1 20.1 0 0 0 5.99 5.89.87.87 0 0 0 .43-.58 7.73 7.73 0 0 1-2.1-1.02.69.69 0 0 1-.07-.72c.14-.1.28-.2.41-.31a.74.74 0 0 1 .8.02l.07.03c1.68 1.24 3.5 2.02 5.74 2.28a.72.72 0 0 0 .76 0c2.24-.26 4.06-1.04 5.74-2.28l.07-.03a.74.74 0 0 1 .8-.02c.13.11.27.21.41.31a.69.69 0 0 1-.07.72c-.64.35-1.33.66-2.1 1.02a.87.87 0 0 0 .43.58 20.17 20.17 0 0 0 6-5.88.78.78 0 0 0-.11-.89Z"/></svg>
+              <span>Discord — @under0construction</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/xTheRuki" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.72 1.26 3.38.97.1-.76.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.38-5.27 5.66.42.36.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <p>© 2026 <strong>TheRuki</strong> — ساخته با کد، میزکرفت و کمی جادوی CSS</p>
-    <p class="footer-dim">Powered by static files · no trackers, no mystery</p>
+    <div class="container footer-inner">
+      <p class="mono" dir="ltr">TheRuki — built with intent</p>
+      <p class="mono mono-dim" dir="ltr">2026 · html · css · js · vanilla</p>
+    </div>
   </footer>
 
   <script src="script.js" defer></script>
