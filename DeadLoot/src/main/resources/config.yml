@@ -1,0 +1,23 @@
+settings:
+  enabled: true
+  broadcast-created: true
+  drop-experience: false
+  allow-breaking: false
+  # Minutes before an unlooted death chest expires and its contents drop.
+  # 0 means death chests never expire.
+  expiry-minutes: 0
+
+messages:
+  gui-title: "&8Death Chest of %player%"
+  chest-created: "&aYour items were stored in a death chest at &e%world% %x%, %y%, %z%&a."
+  created-broadcast: "&c%player% &7died and dropped a death chest at &e%world% %x%, %y%, %z%&7."
+  already-open: "&cThis death chest is already being looted."
+  cannot-break: "&cDeath chests cannot be broken while they still contain loot."
+  chest-broken: "&eThe death chest was broken and its contents dropped."
+  only-players: "&cOnly players can use this command."
+  no-permission: "&cYou don't have permission to use this command."
+  reload-success: "&aDeadLoot configuration reloaded."
+  admin-usage: "&cUsage: /deadloot reload | /deadloot list"
+  list-header: "&aActive death chests: &e%count%"
+  list-entry: "&7#%id% &e%player% &7at &e%world% %x%, %y%, %z%"
+  list-empty: "&eThere are no active death chests."
