@@ -39,6 +39,9 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-62B957?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" />
+  <a href="https://xtheruki.github.io/xTheRuki/">
+    <img src="https://img.shields.io/badge/Site-1B1526?style=for-the-badge&logo=github&logoColor=c084fc&label=LIVE+SITE" alt="Live Site" />
+  </a>
 </p>
 
 <p align="center">
